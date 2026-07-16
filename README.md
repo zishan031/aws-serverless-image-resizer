@@ -1,3 +1,9 @@
+<img width="1366" height="768" alt="Screenshot (182)" src="https://github.com/user-attachments/assets/76d4b0bf-97ea-48f8-b962-a746066ddc54" />
+<img width="1366" height="768" alt="Screenshot (183)" src="https://github.com/user-attachments/assets/0933bd2d-388d-422c-8344-7c813f039f7d" />
+<img width="1366" height="768" alt="Screenshot (184)" src="https://github.com/user-attachments/assets/fa1ba591-d372-440c-8b23-f6ddbc323d97" />
+<img width="1366" height="768" alt="Screenshot (185)" src="https://github.com/user-attachments/assets/a4bad6fe-06fe-4562-9228-a5d6871c0c3a" />
+
+
 # AWS Serverless Image Resizer
 
 A serverless web application that automatically resizes images uploaded by users using **AWS Lambda**, **Amazon S3**, and **Python (Pillow)**.
